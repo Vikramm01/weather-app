@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Weather App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="top">
+      <div>
+        <h1>Weather</h1>
+        <p class="subtitle">Forecast, air quality and daily guidance</p>
+      </div>
+      <div class="toolbar">
+        <span id="userName" class="muted"></span>
+        <button type="button" id="unitBtn" title="Change unit">°C</button>
+        <button type="button" id="themeBtn" title="Change theme">🌙</button>
+        <button type="button" id="authBtn">Login</button>
+      </div>
+    </header>
+
+    <form id="searchForm" autocomplete="off">
+      <div class="searchBox">
+        <input id="cityInput" placeholder="Search for a city, e.g. Panipat" autocomplete="off">
+        <ul id="suggestions" class="suggestions" hidden></ul>
+      </div>
+      <button type="submit" class="primary">Search</button>
+      <button type="button" id="locBtn" title="Use my location">📍</button>
+    </form>
+
+    <div id="recent" class="recent"></div>
+    <div id="favs" class="recent favs"></div>
+
+    <div id="result"></div>
+
+    <div class="card" id="cmpCard">
+      <div class="title">Compare two cities</div>
+      <form id="cmpForm" autocomplete="off" class="cmpForm">
+        <input id="cmpA" placeholder="City 1 (leave empty for current city)">
+        <input id="cmpB" placeholder="City 2, e.g. Delhi" required>
+        <button type="submit" class="primary">Compare</button>
+      </form>
+      <div id="cmpOut"></div>
+    </div>
+  </main>
+
+  <dialog id="authDialog">
+    <form id="authForm" autocomplete="off">
+      <h2 id="authTitle">Login</h2>
+      <input id="nameInput" placeholder="Full name" hidden>
+      <input id="emailInput" type="email" placeholder="Email address" required>
+      <input id="passInput" type="password" placeholder="Password (min 6 characters)" required>
+      <div id="authErr" class="error"></div>
+      <button type="submit" class="primary" id="authSubmit">Login</button>
+      <button type="button" id="authSwitch">Create a new account</button>
+      <button type="button" id="authClose">Cancel</button>
+    </form>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
