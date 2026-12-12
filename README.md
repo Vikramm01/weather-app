@@ -2,7 +2,7 @@
 
 A full-stack weather web app with live weather, air quality (AQI), smart daily advice, activity suggestions, city comparison, and user accounts with saved favourite cities.
 
-> **Live demo:** _add your link here after deployment_
+
 
 ## Features
 
