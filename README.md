@@ -100,11 +100,7 @@ The frontend talks to the backend through the `API` constant at the top of `fron
 | POST | `/api/auth/...` | Sign up and log in |
 | GET / POST / DELETE | `/api/favorites` | Manage a user's favourite cities (requires login) |
 
-## Deployment
 
-- **Database:** MongoDB Atlas
-- **Backend:** Render (set `MONGO_URI` and `JWT_SECRET` as environment variables)
-- **Frontend:** Netlify or Vercel (update `API` in `script.js` to the Render URL)
 
 ## Roadmap
 
